@@ -5,16 +5,11 @@
 
 ![Mint Fluent Desktop](screenshots/desktop-preview.png)
 
-*Linux Mint Cinnamon personalizado com Mint Fluent.*
+*Mint Fluent v1.0.0 Alpha — Linux Mint Cinnamon Live Session.*
 
-*Actual desktop screenshot — Full HD 1920x1080.*
+*Captura real do ambiente personalizado.*
 
 
-![Status](https://img.shields.io/badge/status-alpha-orange)
-![License](https://img.shields.io/badge/license-MIT-blue)
-![Desktop](https://img.shields.io/badge/desktop-Cinnamon-green)
-
-Windows-inspired desktop ergonomics for Linux Mint.
 
 ## Sobre o projeto
 
