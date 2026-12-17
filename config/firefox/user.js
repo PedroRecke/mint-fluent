@@ -1,0 +1,9 @@
+user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
+user_pref("general.smoothScroll", false);
+user_pref("layout.css.devPixelsPerPx", "-1.0");
+user_pref("font.size.variable.x-western", 16);
+user_pref("font.size.fixed.x-western", 14);
+user_pref("font.minimum-size.x-western", 12);
+user_pref("font.size.variable.x-unicode", 16);
+user_pref("font.size.fixed.x-unicode", 14);
+user_pref("font.minimum-size.x-unicode", 12);

@@ -1,0 +1,15 @@
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.iso
+*.wim
+*.zip
+*.reg
+*.dconf
+*.sqlite
+*.log
+*.backup*
+.env
+hosts.yml
+prefs.js

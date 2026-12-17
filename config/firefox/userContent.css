@@ -1,0 +1,35 @@
+@-moz-document url-prefix("https://www.google.com/search"),
+               url-prefix("https://www.google.com.br/search") {
+
+    .VwiC3b,
+    .VwiC3b span,
+    .IsZvec,
+    .aCOpRe,
+    .st {
+        font-size: 16px !important;
+        line-height: 1.5 !important;
+    }
+
+    cite,
+    cite span,
+    .tjvcx,
+    .qLRx3b {
+        font-size: 15px !important;
+    }
+
+    #hdtb,
+    #hdtb a,
+    #hdtb span,
+    [role="tab"] {
+        font-size: 16px !important;
+    }
+
+    #rhs .kno-rdesc,
+    #rhs .kno-rdesc span,
+    #rhs .w8qArf,
+    #rhs .LrzXr,
+    #rhs .Z1hOCe {
+        font-size: 16px !important;
+        line-height: 1.5 !important;
+    }
+}

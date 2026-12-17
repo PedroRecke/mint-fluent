@@ -1,0 +1,14 @@
+:root,
+.tabbrowser-tab,
+.tab-label,
+#urlbar,
+#urlbar-input,
+#searchbar,
+toolbarbutton,
+menu,
+menuitem,
+panel,
+#PersonalToolbar {
+    font-family: "Segoe UI Variable", Inter, sans-serif !important;
+    font-size: 14px !important;
+}
