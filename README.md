@@ -1,5 +1,15 @@
 # Mint Fluent
 
+
+## Desktop Preview
+
+![Mint Fluent Desktop](screenshots/desktop-preview.png)
+
+*Linux Mint Cinnamon personalizado com Mint Fluent.*
+
+*Actual desktop screenshot — Full HD 1920x1080.*
+
+
 ![Status](https://img.shields.io/badge/status-alpha-orange)
 ![License](https://img.shields.io/badge/license-MIT-blue)
 ![Desktop](https://img.shields.io/badge/desktop-Cinnamon-green)
