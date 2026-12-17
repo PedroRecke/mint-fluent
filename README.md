@@ -3,7 +3,7 @@
 
 ## Desktop Preview
 
-![Mint Fluent Desktop](screenshots/desktop-preview.png)
+![Mint Fluent Desktop](screenshots/desktop-novo.png)
 
 *Mint Fluent v1.0.0 Alpha — Linux Mint Cinnamon Live Session.*
 
